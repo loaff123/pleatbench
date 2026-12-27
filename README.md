@@ -1,5 +1,7 @@
 # Pleatbench
 
+[Try Pleatbench · 在线体验](https://loaff123.github.io/pleatbench/)
+
 The same eleven panels can fit in eight levels with a total crease width of 12, or in eleven levels with a total of 7. Pleatbench shows which turns make the difference.
 
 Use it to compare flat paper-strip layouts, test a mountain and valley pattern, or find which undecided creases must face one way to keep the minimum total. Width counts the level slots strictly between neighbouring panels. A width of zero means the panels occupy consecutive slots.
