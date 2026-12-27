@@ -1,0 +1,1 @@
+{"assignments": 1946820, "cases": 370, "cells": 1900, "corruptions_caught": ["count", "ways", "minimum", "missing cell", "unexpected or repeated cell", "level range or shape", "witness cost", "polarity", "infeasible witness", "overlap", "through", "interleaving"], "infeasible": 1036, "mismatches": 0, "seed": 20261227, "witnesses": 864}

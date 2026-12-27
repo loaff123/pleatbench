@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Pleatbench · Paper folding</title>
+    <link rel="stylesheet" href="./style.css" />
+    <link rel="icon" href="data:," />
+    <script type="module" src="./app.mjs"></script>
+  </head>
+  <body>
+    <header>
+      <div class="wrap line">
+        <div class="brand">
+          <svg aria-hidden="true" width="41" height="34" viewBox="0 0 41 34">
+            <path d="M2 30 L2 7 L16 2 L16 25Z" fill="#bb451e" />
+            <path d="M16 2L25 9V32L16 25Z" fill="#eab28d" />
+            <path d="M25 9L39 4V27L25 32Z" fill="#135453" /></svg
+          >Pleatbench
+        </div>
+        <button id="lang">简体中文</button>
+      </div>
+    </header>
+    <main class="wrap">
+      <div class="intro line">
+        <div>
+          <h1 id="title"></h1>
+          <p id="intro"></p>
+        </div>
+        <label
+          ><span id="case"></span
+          ><select id="sample"></select
+        ></label>
+      </div>
+      <form id="editor" novalidate>
+        <label
+          ><span id="lengthLabel"></span><input id="lengths" spellcheck="false" autocomplete="off"
+        /></label>
+        <label
+          ><span id="patternLabel"></span><input id="folds" spellcheck="false" autocomplete="off"
+        /></label>
+        <label
+          ><span id="limitLabel"></span><input id="limit" type="number" min="2" max="11" step="1"
+        /></label>
+        <button class="strong" id="run" type="submit"></button><button type="button" id="reset"></button>
+      </form>
+      <p class="note" id="hint"></p>
+      <p role="alert" hidden id="error"></p>
+      <p role="status" id="busy"></p>
+      <div id="workspace" hidden>
+        <div class="mainGrid">
+          <section class="card sketch">
+            <div class="line">
+              <h2 id="heading"></h2>
+              <span id="tag"></span>
+            </div>
+            <div id="empty" hidden></div>
+            <div id="scene">
+              <div class="metrics" aria-live="polite">
+                <div><span id="hTitle"></span><b id="height"></b></div>
+                <div><span id="bTitle"></span><b id="peak"></b></div>
+                <div><span id="tTitle"></span><b id="total"></b></div>
+              </div>
+              <div id="locator" aria-hidden="true" hidden></div>
+              <div id="diagram" tabindex="0" role="region" aria-label="Diagram"></div>
+              <div class="line legend">
+                <span id="legend"></span><button type="button" id="fit"></button>
+              </div>
+              <div class="note" id="scale"></div>
+              <div class="slider">
+                <label for="crease" id="creaseLabel"></label
+                ><input type="range" min="1" id="crease" /><output id="detail" for="crease"></output>
+              </div>
+            </div>
+          </section>
+          <div class="stack">
+            <section class="card">
+              <h2 id="frontTitle"></h2>
+              <p class="note" id="frontHint"></p>
+              <div id="front"></div>
+              <p id="counts"></p>
+            </section>
+            <section id="choices" class="card compare">
+              <h2 id="choiceTitle"></h2>
+              <p id="possible"></p>
+              <code id="possibleMarks"></code>
+              <p id="best"></p>
+              <code id="bestMarks"></code>
+              <p id="pairHint"></p>
+            </section>
+            <section id="source" class="card compare">
+              <h2 id="sourceTitle"></h2>
+              <div id="figure"></div>
+              <p id="compare"></p>
+              <button id="optimal"></button>
+            </section>
+          </div>
+        </div>
+        <section class="card caps">
+          <div>
+            <h2 id="capsTitle"></h2>
+            <p id="capsInfo"></p>
+            <p id="capsNow"></p>
+          </div>
+          <div id="grid" tabindex="0" role="region" aria-label="Constraints"></div>
+        </section>
+        <details class="card">
+          <summary id="auditTitle"></summary>
+          <div id="audit"></div>
+        </details>
+        <div class="line files">
+          <span id="save"></span>
+          <div>
+            <button id="svg">SVG</button> <button id="json">JSON</button> <button id="csv">CSV</button>
+          </div>
+        </div>
+      </div>
+      <details class="card">
+        <summary id="guideTitle"></summary>
+        <div id="guide"></div>
+      </details>
+    </main>
+    <footer class="wrap">
+      <span id="credit"></span> · <a href="./NOTICE.md" id="notice"></a> · <a href="./LICENSE">MIT</a>
+    </footer>
+  </body>
+</html>

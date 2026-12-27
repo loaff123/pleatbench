@@ -1,0 +1,119 @@
+{
+  "node": "v24.22.3",
+  "seed": 409963,
+  "symmetries": 600,
+  "malformed": 30,
+  "corruptions": 17,
+  "observations": {
+    "study": {
+      "ms": 47.441,
+      "peakMiB": 56.125,
+      "ways": "1865",
+      "branches": 41564,
+      "merges": 14965,
+      "peakLabels": 6930
+    },
+    "long": {
+      "ms": 7.311,
+      "peakMiB": 75.97265625,
+      "ways": "25519526380887263275223313280",
+      "branches": 2895,
+      "merges": 9477,
+      "peakLabels": 42
+    },
+    "stamps2": {
+      "ms": 0.16,
+      "peakMiB": 75.97265625,
+      "ways": "2",
+      "branches": 5,
+      "merges": 2,
+      "peakLabels": 1
+    },
+    "stamps3": {
+      "ms": 0.087,
+      "peakMiB": 75.97265625,
+      "ways": "6",
+      "branches": 13,
+      "merges": 6,
+      "peakLabels": 2
+    },
+    "stamps4": {
+      "ms": 0.08,
+      "peakMiB": 75.97265625,
+      "ways": "16",
+      "branches": 61,
+      "merges": 16,
+      "peakLabels": 3
+    },
+    "stamps5": {
+      "ms": 0.189,
+      "peakMiB": 75.97265625,
+      "ways": "50",
+      "branches": 181,
+      "merges": 50,
+      "peakLabels": 4
+    },
+    "stamps6": {
+      "ms": 0.368,
+      "peakMiB": 75.97265625,
+      "ways": "144",
+      "branches": 1231,
+      "merges": 144,
+      "peakLabels": 5
+    },
+    "stamps7": {
+      "ms": 1.348,
+      "peakMiB": 75.97265625,
+      "ways": "462",
+      "branches": 2619,
+      "merges": 462,
+      "peakLabels": 6
+    },
+    "stamps8": {
+      "ms": 8.934,
+      "peakMiB": 80.0703125,
+      "ways": "1392",
+      "branches": 21337,
+      "merges": 1392,
+      "peakLabels": 7
+    },
+    "stamps9": {
+      "ms": 22.051,
+      "peakMiB": 84.31640625,
+      "ways": "4536",
+      "branches": 39241,
+      "merges": 4536,
+      "peakLabels": 8
+    },
+    "stamps10": {
+      "ms": 62.871,
+      "peakMiB": 84.31640625,
+      "ways": "14060",
+      "branches": 346891,
+      "merges": 14060,
+      "peakLabels": 9
+    },
+    "stamps11": {
+      "ms": 260.08,
+      "peakMiB": 84.31640625,
+      "ways": "46310",
+      "branches": 610919,
+      "merges": 46310,
+      "peakLabels": 10
+    }
+  },
+  "budgetStop": {
+    "lengths": [
+      9,
+      7,
+      9,
+      7,
+      9,
+      7,
+      9,
+      7
+    ],
+    "folds": "???????",
+    "limit": 11
+  }
+}
